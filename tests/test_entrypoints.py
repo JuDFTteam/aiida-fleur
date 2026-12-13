@@ -193,3 +193,10 @@ class TestFleurEntrypoints:
 
         workflow = WorkflowFactory('fleur.relax_torque')
         assert workflow == FleurRelaxTorqueWorkChain
+
+    def test_fleur_gneb_wc_entry_point(self):
+        from aiida.plugins import WorkflowFactory
+        from aiida_fleur.workflows.gneb import FleurGnebWorkChain
+
+        workflow = WorkflowFactory('fleur.gneb')
+        assert workflow == FleurGnebWorkChain

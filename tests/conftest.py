@@ -25,6 +25,14 @@ except ImportError:
 pytest_plugins = ['aiida.manage.tests.pytest_fixtures', 'masci_tools.testing.bokeh']
 
 
+if os.environ.get('AIIDA_TEST_PROFILE'):
+
+    @pytest.fixture(scope='session')
+    def postgres_cluster():
+        """An existing test profile (AIIDA_TEST_PROFILE) is used: no temporary PostgreSQL cluster is needed."""
+        yield None
+
+
 def pytest_addoption(parser):
     parser.addoption('--local-exe-hdf5', action='store_true', help='Is the local executable compiled with HDF5')
 

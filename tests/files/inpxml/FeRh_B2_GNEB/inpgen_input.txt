@@ -1,0 +1,15 @@
+B2 FeRh, G-type AFM cell (fcc primitive, 2 Fe + 2 Rh), GNEB FM-AFM test, a = 3.05 A
+&input film=F /
+ 3.05 3.05 0.0
+ 3.05 0.0 3.05
+ 0.0 3.05 3.05
+ 1.8897261
+4
+ 26 0.0 0.0 0.0
+ 26 0.5 0.5 -0.5
+ 45 0.25 0.25 0.25
+ 45 0.75 0.75 -0.25
+&comp jspins=2 /
+&exco xctyp="vwn" /
+&soc 0.0 0.0 /
+&kpt div1=8 div2=8 div3=8 /

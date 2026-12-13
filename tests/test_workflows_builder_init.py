@@ -181,3 +181,11 @@ class TestFleurWorkchainInterfaces:
         from aiida_fleur.workflows.relax_torque import FleurRelaxTorqueWorkChain
 
         builder = FleurRelaxTorqueWorkChain.get_builder()
+
+    def test_fleur_gneb_wc_init(self):
+        """
+        Test the interface of the GNEB workchain
+        """
+        from aiida_fleur.workflows.gneb import FleurGnebWorkChain
+
+        builder = FleurGnebWorkChain.get_builder()
