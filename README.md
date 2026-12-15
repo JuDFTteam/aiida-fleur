@@ -1,5 +1,9 @@
 # FLEUR with AiiDA
 
+ATTENTION, this project is no longer in use. The development currently continues on
+[iffgit.fz-juelich.de](https://iffgit.fz-juelich.de/fleur/aiida-fleur) .
+=================
+
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/release/JuDFTteam/aiida-fleur.svg)](https://github.com/JuDFTteam/aiida-fleur/releases)
 [![PyPI version](https://img.shields.io/pypi/v/aiida-fleur)](https://pypi.org/project/aiida-fleur/)
