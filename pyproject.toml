@@ -110,6 +110,7 @@ Source = "https://github.com/JuDFTteam/aiida-fleur"
 "fleur.base" = "aiida_fleur.workflows.base_fleur:FleurBaseWorkChain"
 "fleur.cutoff_conv" = "aiida_fleur.workflows.cutoff_conv:FleurCutoffConvWorkChain"
 "fleur.fsm" = "aiida_fleur.workflows.fsm:FleurFsmWorkChain"
+"fleur.eos_denmat" = "aiida_fleur.workflows.eos_denmat:FleurEosDenMatWorkChain"
 
 [tool.coverage.run]
 omit = [

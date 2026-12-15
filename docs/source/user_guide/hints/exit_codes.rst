@@ -36,6 +36,8 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 +-----------+---------------------------------------------------------+------------------------+
 | 230       | Invalid workchain parameters                            | EOS                    |
 +-----------+---------------------------------------------------------+------------------------+
+| 230       | Invalid workchain parameters                            | EOS DenMat             |
++-----------+---------------------------------------------------------+------------------------+
 | 230       | Invalid workchain parameters                            | MAE                    |
 +-----------+---------------------------------------------------------+------------------------+
 | 230       | Invalid workchain parameters                            | MAE Conv               |
@@ -54,6 +56,8 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 +-----------+---------------------------------------------------------+------------------------+
 | 231       | Invalid input configuration                             | DMI                    |
 +-----------+---------------------------------------------------------+------------------------+
+| 231       | Invalid input configuration                             | EOS DenMat             |
++-----------+---------------------------------------------------------+------------------------+
 | 231       | Invalid input configuration                             | MAE                    |
 +-----------+---------------------------------------------------------+------------------------+
 | 231       | Invalid input configuration                             | SCF                    |
@@ -63,6 +67,9 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 | 231       | Invalid input configuration                             | BandDos                |
 +-----------+---------------------------------------------------------+------------------------+
 | 233       | Input codes do not correspond to                        | DMI                    |
+|           | fleur or inpgen codes respectively.                     |                        |
++-----------+---------------------------------------------------------+------------------------+
+| 233       | Input codes do not correspond to                        | EOS DenMat             |
 |           | fleur or inpgen codes respectively.                     |                        |
 +-----------+---------------------------------------------------------+------------------------+
 | 233       | Input codes do not correspond to                        | MAE                    |
@@ -76,6 +83,8 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 +-----------+---------------------------------------------------------+------------------------+
 | 235       | Input file modification failed.                         | DMI                    |
 +-----------+---------------------------------------------------------+------------------------+
+| 235       | Input file modification failed.                         | EOS DenMat             |
++-----------+---------------------------------------------------------+------------------------+
 | 235       | Input file modification failed.                         | MAE                    |
 +-----------+---------------------------------------------------------+------------------------+
 | 235       | Input file modification failed                          | SCF                    |
@@ -85,6 +94,8 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 | 235       | Input file modification failed.                         | BandDos                |
 +-----------+---------------------------------------------------------+------------------------+
 | 236       | Input file was corrupted after modifications            | DMI                    |
++-----------+---------------------------------------------------------+------------------------+
+| 236       | Input file was corrupted after modifications            | EOS DenMat             |
 +-----------+---------------------------------------------------------+------------------------+
 | 236       | Input file was corrupted after modifications            | MAE                    |
 +-----------+---------------------------------------------------------+------------------------+
@@ -187,9 +198,13 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 +-----------+---------------------------------------------------------+------------------------+
 | 360       | Inpgen calculation failed                               | SCF                    |
 +-----------+---------------------------------------------------------+------------------------+
+| 360       | Inpgen calculation failed                               | EOS DenMat             |
++-----------+---------------------------------------------------------+------------------------+
 | 360       | Inpgen calculation failed                               | OrbControl             |  
 +-----------+---------------------------------------------------------+------------------------+
 | 361       | Fleur calculation failed                                | SCF                    |
++-----------+---------------------------------------------------------+------------------------+
+| 370       | All EOS SCF calculations failed                         | EOS DenMat             |
 +-----------+---------------------------------------------------------+------------------------+
 | 380       | Specified substrate is not bcc or fcc,                  | CreateMagnetic         |
 |           | only them are supported                                 |                        |
@@ -197,6 +212,9 @@ The list of all exit codes implemented in AiiDA-FLEUR:
 | 382       | Relaxation calculation failed.                          | CreateMagnetic         |
 +-----------+---------------------------------------------------------+------------------------+
 | 383       | EOS WorkChain failed.                                   | CreateMagnetic         |
++-----------+---------------------------------------------------------+------------------------+
+| 400       | At least one of the EOS SCF calculations did not        | EOS DenMat             |
+|           | finish successfully.                                    |                        |
 +-----------+---------------------------------------------------------+------------------------+
 | 388       | Fleur Calculation failed due to time limits             | FleurBase              |
 |           | and it cannot be resolved (e.g because of no cdn file)  |                        |
